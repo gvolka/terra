@@ -15,6 +15,16 @@ If a cell runs out of options, the generator steps back and tries a different ch
 
 The rules come from the tiles themselves. Each face of a tile is painted with a colour from the palette, and two tiles can only touch where their colours match. So you never write the rules by hand, you just paint the tiles.
 
+## The tiles
+
+- `Assets/All/Tile` has the four tile meshes (`1.obj` to `4.obj`, modelled in Rhino) and their prefabs.
+- `Empty.prefab` is an empty tile, so WFC can leave open space.
+- `Assets/All/Palette.asset` holds the face colours that decide which tiles fit together.
+
+## Cutting to the site
+
+`Untitled-1-01.png` is the site drawing, shown on the `Pic` plane under the grid. When you press Space, `Bound.cs` checks the pixel under each tile. Tiles over white stay, and tiles over the yellow shape are hidden, so the shape is cut out of the field.
+
 ## How to run
 
 1. Open the project in Unity 2021.3.
