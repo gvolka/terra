@@ -31,3 +31,8 @@ The rules come from the tiles themselves. Each face of a tile is painted with a 
 2. Open `Assets/All/New.unity`.
 3. Select the `Generator` object and press Generate in its inspector.
 4. Press Play, then Space to cut the tiles to the site.
+
+## Notes
+
+- Tessera (in `Assets/Tessera`) is a paid package from the Unity Asset Store, and its samples are left in for reference.
+- `New File.zip` is a backup of the site files (`Bound.cs`, the image and the `Pic` plane).
