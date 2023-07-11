@@ -35,3 +35,7 @@ crashlytics-build.properties
 # os
 .DS_Store
 Thumbs.db
+
+# tessera (asset store package, kept local only)
+/Assets/Tessera/
+/Assets/Tessera.meta
